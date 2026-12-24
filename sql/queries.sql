@@ -1,7 +1,7 @@
 -- =====================================================================
 -- DBA Mini-Project - REWATER - queries.sql
--- Q1-Q5 are also written in relational algebra in the report (Ch. 4).
--- Q6-Q10: outer join, GROUP BY / HAVING, subqueries (Ch. 5).
+-- Q1-Q5 are also written in relational algebra in the report.
+-- Q6-Q10: outer join, GROUP BY / HAVING, subqueries.
 -- =====================================================================
 
 -- Q1. Which sites are active, and which client owns each one?
@@ -81,7 +81,7 @@ WHERE (r.result_value > l.max_value OR r.result_value < l.min_value)
 ORDER BY r.sample_code;
 
 -- =====================================================================
--- Transaction (Ch. 3): replace the filter of site 3.
+-- Transaction: replace the filter of site 3.
 -- Retiring the old filter, adding the new one and its media must be
 -- all or nothing: the site must never be left without an active filter.
 -- =====================================================================
