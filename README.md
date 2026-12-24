@@ -1,4 +1,4 @@
-# DBA Mini-Project – Rahmani Sara – REWATER
+# DBA Mini-Project – Rahmani Sara AI G3 – REWATER
 
 Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 
