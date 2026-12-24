@@ -1,4 +1,4 @@
-# DBA Mini-Project – [Group ID] – [Project title]
+# DBA Mini-Project – Rahmani Sara – REWATER
 
 Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 
@@ -6,16 +6,13 @@ Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 
 | Role | Name (LAST NAME First name) | GitHub ID |
 |---|---|---|
-| Leader – requirements and EER diagram | Rahmani 
-sara | bsrahmani-cmyk|
-| Relational schema and normalization | Rahmani 
-sara | bsrahmani-cmyk |
-| SQL script (tables, constraints, data, views) | Rahmani 
-sara | bsrahmani-cmyk |
-| Relational algebra and SQL queries | Rahmani 
-sara | bsrahmani-cmyk |
-| Transaction and report (group of 5) | Rahmani 
-sara | bsrahmani-cmyk |
+| Leader – requirements and EER diagram | RAHMANI Sara | bsrahmani-cmyk |
+| Relational schema and normalization | RAHMANI Sara | bsrahmani-cmyk |
+| SQL script (tables, constraints, data, views) | RAHMANI Sara | bsrahmani-cmyk |
+| Relational algebra and SQL queries | RAHMANI Sara | bsrahmani-cmyk |
+| Transaction and report | RAHMANI Sara | bsrahmani-cmyk |
+
+This is an individual project: one student holds every role.
 
 **Option:** A / B / C  **Project or subject:** …
 
