@@ -6,11 +6,16 @@ Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 
 | Role | Name (LAST NAME First name) | GitHub ID |
 |---|---|---|
-| Leader – requirements and EER diagram | | |
-| Relational schema and normalization | | |
-| SQL script (tables, constraints, data, views) | | |
-| Relational algebra and SQL queries | | |
-| Transaction and report (group of 5) | | |
+| Leader – requirements and EER diagram | Rahmani 
+sara | bsrahmani-cmyk|
+| Relational schema and normalization | Rahmani 
+sara | bsrahmani-cmyk |
+| SQL script (tables, constraints, data, views) | Rahmani 
+sara | bsrahmani-cmyk |
+| Relational algebra and SQL queries | Rahmani 
+sara | bsrahmani-cmyk |
+| Transaction and report (group of 5) | Rahmani 
+sara | bsrahmani-cmyk |
 
 **Option:** A / B / C  **Project or subject:** …
 
